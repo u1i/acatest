@@ -6,8 +6,8 @@ main:
   - title: "Experiences"
     url: /experiences/
 
-  - title: "CV"
-    url: /files/cv.pdf
+  # - title: "CV"
+  #   url: /files/cv.pdf
 
   # - title: "Talks"
   #   url: /talks/    

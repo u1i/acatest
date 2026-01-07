@@ -1,26 +1,22 @@
 # main links links
 main:
-  - title: "Publications"
-    url: /publications/
-    
-  - title: "Experiences"
-    url: /experiences/
+  - title: "About"
+    url: /
 
-  # - title: "CV"
-  #   url: /files/cv.pdf
+  - title: "Newsletter"
+    url: /newsletter/
 
-  # - title: "Talks"
-  #   url: /talks/    
+  - title: "Books"
+    url: /books/
 
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-    
-  # - title: "Guide"
-  #   url: /markdown/
+  - title: "Open Source"
+    url: /opensource/
+
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "Speaking"
+    url: /speaking/
+
+  - title: "Articles"
+    url: /articles/

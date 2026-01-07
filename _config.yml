@@ -7,13 +7,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Qiao Rui 乔锐"
+title                    : "Uli Hitzel"
 title_separator          : "-"
-name                     : &name "Qiao Rui"
-description              : &description "PhD Student in Machine Learning"
-url                      : https://qiaoruiyt.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "qiaoruiyt/qiaoruiyt.github.io"
+name                     : &name "Uli Hitzel"
+description              : &description "Executive Geek"
+url                      : https://u1i.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/acatest" # the subpath of your site, e.g. "/blog"
+repository               : "u1i/acatest"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -70,7 +70,6 @@ social:
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
 
-
 # Analytics
 analytics:
   provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
@@ -80,48 +79,16 @@ analytics:
 
 # Site Author
 author:
-  name             : "Rui Qiao"
-  avatar           : "profile.jpg"
-  bio              : "Research Scientist @ Meta"
-  location         : "Singapore"
-  employer         :
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=Ox5Z9EwAAAAJ&hl=en"
-  email            :
-  researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : "qiaoruiyt"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         :
-  orcid            : "http://orcid.org/0000-0002-6719-4490"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : "ray_qiaorui"
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
-
+  name             : "Uli Hitzel"
+  avatar           : "uli2-round-small2.png"
+  bio              : "Executive Geek"
 
 # Reading Files
 include:
   - .htaccess
   - _pages
   - files
+  - resources
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
